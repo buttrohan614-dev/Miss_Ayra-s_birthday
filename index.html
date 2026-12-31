@@ -1,114 +1,416 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#081426">
-<title>Ayra — A Birthday Made of Magic</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c32">
+<title>Happy Birthday Ayra ❤️</title>
+
 <style>
-:root{--night:#071321;--blue:#10263c;--silver:#eaf2f8;--muted:#aebdca;--gold:#d9c18a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#1b3550 0,#0a1829 42%,#050b14 100%);color:var(--silver);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-button{font:inherit}.screen{min-height:100svh;display:none;position:relative;overflow:hidden;padding:28px 18px;align-items:center;justify-content:center;text-align:center}.screen.active{display:flex;animation:fade .8s ease both}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.stars,.sparkles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 9px 2px #b9dcff;animation:twinkle 2.8s infinite ease-in-out alternate}
-@keyframes twinkle{to{opacity:.18;transform:scale(.45)}}
-.panel{position:relative;z-index:2;width:min(680px,100%);padding:clamp(24px,6vw,52px) clamp(18px,5vw,44px);border:1px solid #cbd9e633;border-radius:28px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:0 24px 80px #0008,inset 0 1px #fff2;backdrop-filter:blur(12px)}
-.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c5d5e4}
-h1{font-size:clamp(42px,10vw,76px);font-weight:normal;line-height:1.05;margin:18px 0 12px;text-shadow:0 0 25px #9acfff55}
-h2{font-size:clamp(28px,7vw,44px);font-weight:normal;margin:12px 0 20px}
-p{font-size:clamp(17px,4vw,20px);line-height:1.75;color:#d5e0e9}
-.small{font:12px Arial,sans-serif;color:var(--muted);letter-spacing:1px}
-.btn{border:1px solid #d8e8f2a8;background:linear-gradient(135deg,#dce8f2,#9fb5c8);color:#102033;border-radius:999px;padding:14px 25px;margin:12px 5px;cursor:pointer;box-shadow:0 8px 25px #0004;transition:.2s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:#ffffff0b;color:#edf6ff;border-color:#d9e6f566}
-.hint{font:12px Arial,sans-serif;color:#aebdca;margin-top:14px}
-.balloon-area{height:260px;display:flex;align-items:end;justify-content:center;gap:clamp(5px,3vw,18px);margin:18px 0 4px}
-.balloon{width:clamp(45px,13vw,72px);height:clamp(62px,17vw,96px);border-radius:52% 48% 48% 52%;position:relative;cursor:pointer;box-shadow:inset -10px -9px 18px #0003,inset 9px 8px 15px #fff5,0 0 20px #d9eaff33;animation:float 2.8s ease-in-out infinite alternate}
-.balloon:nth-child(2n){animation-delay:-1s}.balloon:before{content:"";position:absolute;bottom:-8px;left:44%;border-left:5px solid transparent;border-right:5px solid transparent;border-top:9px solid #cbd9e8}
-.balloon:after{content:"";position:absolute;top:100%;left:50%;height:92px;border-left:1px solid #d5e4ed88}
-.balloon span{position:absolute;inset:0;display:grid;place-items:center;font-size:23px;text-shadow:0 1px 5px #0008}
-@keyframes float{to{transform:translateY(-18px) rotate(4deg)}}
-.pop{animation:pop .3s forwards!important}@keyframes pop{to{transform:scale(1.6);opacity:0}}
-.progress{font:12px Arial;color:#b9c9d8;letter-spacing:1px;margin:15px}
-.message-no{font:11px Arial;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
-.message-text{min-height:150px;display:grid;place-items:center}
-.message-text p{animation:rise .65s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.newyear{background:radial-gradient(ellipse at 50% 30%,#29445c,#091728 62%,#050b14)}
-.firework{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 #dcecff;animation:burst 2.5s infinite}
-@keyframes burst{0%{box-shadow:0 0 0 0 #dcecff;opacity:1}70%{box-shadow:0 0 0 48px #dcecff00;opacity:.7}100%{opacity:0}}
-.paw{font-size:clamp(22px,5vw,34px);color:#eaf2f8;opacity:.9}
-.cake{font-size:74px;filter:drop-shadow(0 0 20px #f3d9a566)}
-footer{font:11px Arial;color:#8ea2b5;margin-top:25px}
-#music{position:fixed;right:14px;top:14px;z-index:20;border:1px solid #dce8f277;background:#10263ccc;color:#fff;border-radius:99px;padding:10px 13px;font:12px Arial;backdrop-filter:blur(8px)}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  min-height:100vh;
+  overflow-x:hidden;
+  color:#fff;
+  text-align:center;
+  font-family:Georgia,serif;
+  background:linear-gradient(145deg,#071326,#172b48,#526781);
+}
+section{
+  min-height:100vh;
+  padding:75px 20px;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  animation:fadeIn 1s ease;
+}
+section.active{display:flex}
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(15px)}
+  to{opacity:1;transform:translateY(0)}
+}
+h1{
+  font-size:clamp(2.5rem,9vw,4.6rem);
+  margin:15px 0;
+  color:#fff;
+  text-shadow:0 0 18px #c9e1ff,0 0 35px #91b5e7;
+}
+h2{font-size:clamp(1.5rem,5vw,2.3rem);margin:15px 0;color:#e5efff}
+p{
+  max-width:680px;
+  margin:12px auto;
+  line-height:1.9;
+  font-size:1.08rem;
+  color:#f0f5ff;
+}
+button{
+  padding:14px 25px;
+  margin:12px 7px;
+  border:1px solid #fff;
+  border-radius:35px;
+  color:#10203a;
+  background:linear-gradient(135deg,#fff,#b8cce5);
+  font-size:1rem;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 5px 25px #b9d7ff55;
+  transition:transform .25s;
+}
+button:active{transform:scale(.94)}
+.eyebrow{
+  letter-spacing:5px;
+  color:#dceaff;
+  font-size:.85rem;
+  text-transform:uppercase;
+}
+.glow{animation:glow 2s ease-in-out infinite alternate}
+@keyframes glow{
+  to{text-shadow:0 0 30px #fff,0 0 55px #9bcaff}
+}
+
+/* HEART BALLOONS */
+#balloonLayer{
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:2;
+}
+.balloon{
+  position:absolute;
+  bottom:-150px;
+  width:48px;
+  height:48px;
+  background:var(--balloon);
+  transform:rotate(-45deg);
+  border-radius:5px 0 5px 0;
+  pointer-events:auto;
+  cursor:pointer;
+  filter:drop-shadow(0 0 9px #fff5);
+  animation:floatBalloon linear forwards;
+}
+.balloon:before,.balloon:after{
+  content:"";
+  position:absolute;
+  width:48px;
+  height:48px;
+  background:var(--balloon);
+  border-radius:50%;
+}
+.balloon:before{top:-24px;left:0}
+.balloon:after{top:0;left:24px}
+.balloon .string{
+  position:absolute;
+  top:62px;
+  left:22px;
+  width:1px;
+  height:65px;
+  background:#ffffffaa;
+  transform:rotate(45deg);
+}
+@keyframes floatBalloon{
+  to{transform:translateY(-125vh) rotate(-45deg);opacity:0}
+}
+.balloon.popped{animation:popBalloon .25s forwards}
+@keyframes popBalloon{
+  to{transform:scale(1.8) rotate(-45deg);opacity:0}
+}
+
+/* PHOTOS */
+.photos{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:25px;
+  margin:30px auto;
+  max-width:850px;
+}
+.photos img{
+  display:block;
+  width:min(78vw,300px);
+  height:370px;
+  object-fit:cover;
+  border:3px solid #e6f1ff;
+  border-radius:24px;
+  box-shadow:0 0 30px #d8e8ff66;
+  animation:photoFloat 4s ease-in-out infinite;
+}
+.photos img:nth-child(2){animation-delay:1.2s}
+@keyframes photoFloat{
+  50%{transform:translateY(-10px)}
+}
+.photo-note{font-size:.85rem;color:#d5e4fa}
+
+/* LETTER */
+.letter{
+  width:min(100%,720px);
+  padding:30px 23px;
+  border:1px solid #dceaff99;
+  border-radius:24px;
+  background:#ffffff13;
+  box-shadow:0 0 35px #bcd8ff25;
+  backdrop-filter:blur(10px);
+}
+.poetry{
+  direction:rtl;
+  font-size:1.35rem;
+  line-height:2.2;
+  color:#fff;
+  margin-top:20px;
+}
+
+/* CAKE */
+.cake{
+  font-size:105px;
+  margin:20px;
+  animation:cakeBounce 2s ease-in-out infinite;
+}
+@keyframes cakeBounce{
+  50%{transform:translateY(-12px)}
+}
+
+/* CONFETTI */
+.confetti{
+  position:fixed;
+  top:-20px;
+  z-index:10;
+  pointer-events:none;
+  animation:fall 3.5s linear forwards;
+}
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(720deg);opacity:0}
+}
+#musicButton{
+  position:fixed;
+  bottom:15px;
+  right:12px;
+  z-index:20;
+  font-size:.85rem;
+  padding:11px 17px;
+}
+footer{padding:25px;color:#dceaff}
+@media(max-width:450px){
+  .photos img{height:330px}
+  section{padding:65px 17px}
+}
 </style>
 </head>
+
 <body>
-<button id="music" aria-label="Play birthday music">♫ Play music</button>
-<div class="stars" id="stars"></div>
-<section class="screen active" id="s0"><div class="panel">
-<div class="eyebrow">A little surprise, made with love</div><div class="paw">🐾 ✧ 🐾</div>
-<h1>For Ayra</h1><h2>A Birthday Made of Magic</h2>
-<p>Some days are special. And then there are days that make the whole world feel a little brighter.</p>
-<button class="btn" onclick="go(1)">Open your surprise ✨</button>
-<div class="hint">A tiny journey is waiting for you</div>
-</div></section>
-<section class="screen" id="s1"><div class="panel">
-<div class="eyebrow">First, make a little wish</div><h2>Pop the paw balloons 🐾</h2>
-<p>Har balloon ke andar ek chhoti si wish chhupi hai.</p>
-<div class="balloon-area" id="balloons">
-<div class="balloon" style="background:linear-gradient(135deg,#f8fbff,#8da8bd)"><span>🐾</span></div>
-<div class="balloon" style="background:linear-gradient(135deg,#fff,#a9bdce)"><span>🐾</span></div>
-<div class="balloon" style="background:linear-gradient(135deg,#dce9f3,#718ca4)"><span>🐾</span></div>
-<div class="balloon" style="background:linear-gradient(135deg,#fff,#b7c8d8)"><span>🐾</span></div>
-<div class="balloon" style="background:linear-gradient(135deg,#e8f0f6,#849eb5)"><span>🐾</span></div>
-</div>
-<div class="progress" id="popCount">0 / 5 popped</div><div class="hint">Tap each balloon</div>
-<button class="btn" id="balloonNext" style="display:none" onclick="go(2)">Continue to your wishes →</button>
-</div></section>
-<section class="screen" id="s2"><div class="panel">
-<div class="eyebrow">A few words, just for you</div><div class="message-no" id="msgNo">Wish 01</div>
-<div class="message-text"><p id="msgText">May your days be gentle, your heart be light, and your smile find a thousand reasons to stay.</p></div>
-<button class="btn" id="nextMsg" onclick="nextMessage()">Next message →</button>
-<div class="hint" id="msgHint">One little wish at a time</div>
-</div></section>
-<section class="screen newyear" id="s3"><div class="panel">
-<div class="eyebrow">And before your birthday wishes continue…</div><div class="paw">✦ ✧ ✦</div>
-<h1>Happy New Year!</h1><h2>Welcome, 2027 ✨</h2>
-<p>A brand-new year is beginning, and may it bring fresh hope, peaceful moments, beautiful surprises and countless reasons to smile.</p>
-<p>May this year be kind to you, and may every new chapter hold something wonderful.</p>
-<button class="btn" onclick="go(4)">Back to your birthday surprise →</button>
-</div></section>
-<section class="screen" id="s4"><div class="panel">
-<div class="eyebrow">One more thing I want you to know</div><h2>You're someone worth celebrating</h2>
-<div class="message-text"><p>Never forget how precious you are. I hope life gives you the same warmth, kindness and happiness that you bring into the lives around you. Keep shining in your own beautiful way.</p></div>
-<button class="btn" onclick="go(5)">One last surprise ✨</button>
-</div></section>
-<section class="screen" id="s5"><div class="panel">
-<div class="eyebrow">The day is yours</div><div class="cake">🎂</div><h1>Happy Birthday, Ayra!</h1>
-<p>May your new year of life be filled with love, laughter, good health, beautiful memories and dreams coming true.</p>
-<p>Keep smiling. Keep being you. You deserve all the lovely things life has to offer. 🤍</p>
-<div class="paw">🐾 ✧ 🐾</div>
-<button class="btn ghost" onclick="go(0)">Experience it again ↻</button>
-<footer>Made with warm wishes, a little magic, and lots of love.</footer>
-</div></section>
+
+<div id="balloonLayer"></div>
+
+<section id="opening" class="active">
+  <div class="eyebrow">A little surprise awaits</div>
+  <div style="font-size:65px;margin:20px">💌</div>
+  <h1 class="glow">For Ayra ❤️</h1>
+  <p>Some people make the world a little more beautiful just by being in it.</p>
+  <p>Today, this little surprise is all yours.</p>
+  <button onclick="startSurprise()">Open Your Surprise ✨</button>
+</section>
+
+<section id="birthday">
+  <div class="eyebrow">01 January</div>
+  <h1 class="glow">Happy Birthday<br>Ayra! ❤️</h1>
+  <h2>Today is all about you 🎂</h2>
+  <p>May your day be filled with beautiful moments, endless smiles and all the happiness your heart can hold.</p>
+
+  <div class="photos">
+    <img src="ayra-1.jpeg" alt="Ayra - Photo 1">
+    <img src="ayra-2.jpeg" alt="Ayra - Photo 2">
+  </div>
+  <p class="photo-note">Two beautiful memories, one special day. ❤️</p>
+  <button onclick="showPage('letter')">A Letter For You 💌</button>
+</section>
+
+<section id="letter">
+  <div class="eyebrow">A message from the heart</div>
+  <h1>Dear Ayra ❤️</h1>
+  <div class="letter">
+    <p>Some wishes are too special to fit into ordinary words.</p>
+    <p>May you always find reasons to smile, courage to follow your dreams and people who make you feel appreciated.</p>
+    <p>May every new chapter of your life bring you peace, success and memories worth keeping forever.</p>
+    <p>Never stop being the beautiful soul you are. You deserve all the good things life has to offer. ❤️</p>
+    <h2>For you, a little poetry...</h2>
+    <div class="poetry">
+      تمہاری مسکراہٹ ہمیشہ قائم رہے،<br>
+      تمہاری زندگی خوشیوں سے روشن رہے،<br>
+      ہر دعا میں تمہارے لیے سکون مانگا ہے،<br>
+      تمہارا ہر آنے والا دن حسین رہے۔ ❤️
+    </div>
+  </div>
+  <button onclick="showPage('newyear')">One More Surprise 🎆</button>
+</section>
+
+<section id="newyear">
+  <div style="font-size:75px">🎆✨🎇</div>
+  <div class="eyebrow">A brand new chapter</div>
+  <h1 class="glow">Hello 2027!</h1>
+  <h2>Happy New Year, Ayra ❤️</h2>
+  <p>A new year means new dreams, new memories and another chance for beautiful beginnings.</p>
+  <p>May 2027 bring you countless blessings, success, peace and happiness. May every wish find its way to you.</p>
+  <h2>365 new reasons to smile! ✨</h2>
+  <button onclick="showPage('finale')">The Final Surprise 🎂</button>
+</section>
+
+<section id="finale">
+  <div class="cake">🎂</div>
+  <div class="eyebrow">Make a wish</div>
+  <h1 class="glow">Happy Birthday!</h1>
+  <h2>Ayra ❤️</h2>
+  <p>Close your eyes, make a wish and let this beautiful new chapter begin.</p>
+  <p>May your smile shine brighter with every passing day.</p>
+  <button onclick="celebrate()">Celebrate! 🎉</button>
+  <button onclick="replay()">Replay From Beginning ↻</button>
+</section>
+
+<footer>Made with love, just for Ayra ❤️</footer>
+
+<button id="musicButton" onclick="toggleMusic()">🎵 Play Music</button>
+
 <script>
-const starBox=document.getElementById('stars');
-for(let i=0;i<75;i++){let d=document.createElement('i');d.className='star';d.style.left=Math.random()*100+'%';d.style.top=Math.random()*100+'%';d.style.animationDelay=(Math.random()*3)+'s';d.style.opacity=.25+Math.random()*.7;starBox.appendChild(d)}
-function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById('s'+n).classList.add('active');window.scrollTo(0,0)}
-let popped=0;
-document.querySelectorAll('.balloon').forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('pop'))return;b.classList.add('pop');popped++;document.getElementById('popCount').textContent=popped+' / 5 popped';if(popped===5)document.getElementById('balloonNext').style.display='inline-block'}));
-const messages=[
-"May your days be gentle, your heart be light, and your smile find a thousand reasons to stay.",
-"May every little dream you carry find its way closer to becoming real.",
-"May you always be surrounded by people who appreciate your heart and bring peace to your world.",
-"On difficult days, may you find strength. On happy days, may you find a hundred reasons to celebrate.",
-"May this year surprise you with beautiful moments you never even knew to wish for.",
-"Most of all, never forget: you matter, you are appreciated, and you deserve happiness."
-];let mi=0;
-function nextMessage(){mi++;if(mi===messages.length){go(3);return}document.getElementById('msgNo').textContent='Wish '+String(mi+1).padStart(2,'0');let t=document.getElementById('msgText');t.style.animation='none';void t.offsetWidth;t.style.animation='';t.textContent=messages[mi];document.getElementById('msgHint').textContent=(mi+1)+' of '+messages.length+' little wishes';if(mi===messages.length-1)document.getElementById('nextMsg').textContent='A New Year surprise →'}
-let audioCtx,playing=false,loopTimer;
-function startMusic(){if(playing)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;audioCtx=new AC();playing=true;document.getElementById('music').textContent='♫ Music on';const notes=[523.25,587.33,659.25,783.99,659.25,587.33,523.25,392,440,523.25,587.33,523.25];let idx=0;function note(){if(!playing)return;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[idx%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.09,audioCtx.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.38);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.4);idx++;loopTimer=setTimeout(note,430)}note()}
-document.getElementById('music').addEventListener('click',()=>{if(!playing)startMusic();else{playing=false;clearTimeout(loopTimer);if(audioCtx)audioCtx.suspend();document.getElementById('music').textContent='♫ Play music'}});
+const pages=["opening","birthday","letter","newyear","finale"];
+let balloonTimer=null;
+let musicTimer=null;
+let audioContext=null;
+let musicPlaying=false;
+let noteIndex=0;
+let balloonStarted=false;
+
+const melody=[
+  261.63,329.63,392,329.63,
+  293.66,349.23,440,392,
+  261.63,329.63,392,523.25,
+  440,392,329.63,293.66
+];
+
+function showPage(id){
+  pages.forEach(p=>document.getElementById(p).classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(id!=="opening" && !balloonStarted) startBalloons();
+}
+
+function startSurprise(){
+  showPage("birthday");
+  startBalloons();
+  startMusic();
+}
+
+function startBalloons(){
+  if(balloonStarted)return;
+  balloonStarted=true;
+  const layer=document.getElementById("balloonLayer");
+  const colors=["#ff8fae","#f3d5e5","#b9d8ff","#e8e8f4","#d4b8ff"];
+
+  balloonTimer=setInterval(()=>{
+    const balloon=document.createElement("div");
+    balloon.className="balloon";
+    balloon.style.setProperty("--balloon",colors[Math.floor(Math.random()*colors.length)]);
+    balloon.style.left=Math.random()*94+"vw";
+    balloon.style.animationDuration=(7+Math.random()*5)+"s";
+
+    const string=document.createElement("span");
+    string.className="string";
+    balloon.appendChild(string);
+
+    balloon.addEventListener("click",()=>{
+      balloon.classList.add("popped");
+      setTimeout(()=>balloon.remove(),250);
+    });
+
+    layer.appendChild(balloon);
+    setTimeout(()=>balloon.remove(),12500);
+  },850);
+}
+
+function stopBalloons(){
+  clearInterval(balloonTimer);
+  balloonTimer=null;
+  balloonStarted=false;
+  document.getElementById("balloonLayer").innerHTML="";
+}
+
+function startMusic(){
+  if(musicPlaying)return;
+
+  try{
+    if(!audioContext){
+      audioContext=new (window.AudioContext||window.webkitAudioContext)();
+    }
+    audioContext.resume();
+    musicPlaying=true;
+    playNote();
+    musicTimer=setInterval(playNote,650);
+    updateMusicButton();
+  }catch(e){
+    musicPlaying=false;
+    updateMusicButton();
+  }
+}
+
+function playNote(){
+  if(!musicPlaying || !audioContext)return;
+
+  const oscillator=audioContext.createOscillator();
+  const gain=audioContext.createGain();
+
+  oscillator.type="sine";
+  oscillator.frequency.value=melody[noteIndex%melody.length];
+
+  gain.gain.setValueAtTime(.0001,audioContext.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.065,audioContext.currentTime+.06);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+.55);
+
+  oscillator.connect(gain);
+  gain.connect(audioContext.destination);
+  oscillator.start();
+  oscillator.stop(audioContext.currentTime+.6);
+  noteIndex++;
+}
+
+function toggleMusic(){
+  if(musicPlaying){
+    musicPlaying=false;
+    clearInterval(musicTimer);
+    if(audioContext)audioContext.suspend();
+  }else{
+    startMusic();
+  }
+  updateMusicButton();
+}
+
+function updateMusicButton(){
+  document.getElementById("musicButton").textContent=
+    musicPlaying?"⏸ Pause Music":"🎵 Play Music";
+}
+
+function celebrate(){
+  const symbols=["✨","💖","🎉","🤍","💕","🎊"];
+  for(let i=0;i<65;i++){
+    const item=document.createElement("div");
+    item.className="confetti";
+    item.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    item.style.left=Math.random()*100+"vw";
+    item.style.fontSize=(15+Math.random()*20)+"px";
+    item.style.animationDuration=(2+Math.random()*3)+"s";
+    document.body.appendChild(item);
+    setTimeout(()=>item.remove(),5500);
+  }
+}
+
+function replay(){
+  stopBalloons();
+  noteIndex=0;
+  pages.forEach(p=>document.getElementById(p).classList.remove("active"));
+  document.getElementById("opening").classList.add("active");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
 </script>
-</body></html>
+</body>
+</html>
